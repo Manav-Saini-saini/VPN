@@ -1,0 +1,46 @@
+<footer class="site-footer">
+            <div class="container page-container">
+                <div class="card2  d-flex align-items-center justify-content-between">
+                    <div class="info">
+                        <h1 class="heading-five fw-medium">Subscribe Now for Get Special Features!</h1>
+                        <p class="para-eight">Let's subscribe with us and find the fun.</p>
+                    </div>
+                    <button class="btn-3 fw-bold">Subscribe Now</button>
+                </div>
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="./assets/images/svg/vpn-logo.svg" alt="LaslesVPN">
+                        <p>LaslesVPN is a private virtual network that has unique features and high security.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><img src="./assets/images/svg/Facebook.svg" alt=""></a>
+                            <a href="#" aria-label="Twitter"><img src="./assets/images/svg/Twitter.svg" alt=""></a>
+                            <a href="#" aria-label="Instagram"><img src="./assets/images/svg/instagram.svg" alt=""></a>
+                        </div>
+                        <p class="copyright">&copy;2020 LaslesVPN</p>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Product</h3>
+                        <a href="#pricing">Download</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#features">Locations</a>
+                        <a href="#help">Server</a>
+                        <a href="#help">Countries</a>
+                        <a href="#help">Blog</a>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Engage</h3>
+                        <a href="#about">LaslesVPN?</a>
+                        <a href="#help">FAQ</a>
+                        <a href="#help">Tutorials</a>
+                        <a href="#testimonials">About Us</a>
+                        <a href="#help">Privacy Policy</a>
+                        <a href="#help">Terms of Service</a>
+                    </div>
+                    <div class="footer-links">
+                        <h3>Earn Money</h3>
+                        <a href="#pricing">Affiliate</a>
+                        <a href="#pricing">Become Partner</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
